@@ -1,2 +1,1 @@
-# admob-txt
-admob txt
+google.com, pub-8705379459711837, DIRECT, f08c47fec0942fa0
